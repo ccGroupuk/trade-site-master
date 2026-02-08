@@ -1,0 +1,41 @@
+{
+    "identity": {
+        "trade_type": "Plumbing",
+        "city_name": "Bristol",
+        "business_name": "Bristol Plumbing Hub",
+        "logo_text": "Bristol Plumbing Hub"
+    },
+    "contact": {
+        "phone": "07700 900000",
+        "email": "hello@bristolplumbinghub.co.uk"
+    },
+    "seo": {
+        "title": "Expert Plumbers in Bristol | Fast & Reliable",
+        "description": "Top-rated plumbing services in Bristol. Emergency repairs, installations, and maintenance.",
+        "primary_keywords": [
+            "Emergency Plumber",
+            "Boiler Repair",
+            "Bathroom Fitting",
+            "Leak Detection"
+        ]
+    },
+    "hero": {
+        "headline": "Reliable Plumbing Services in Bristol",
+        "subheadline": "Professional, local experts ready to help with all your plumbing needs.",
+        "cta_text": "Get a Free Quote"
+    },
+    "services": [
+        {
+            "title": "Emergency Repairs",
+            "description": "24/7 response for bursts, leaks, and blockages."
+        },
+        {
+            "title": "Boiler Servicing",
+            "description": "Annual checks and repairs for all major boiler brands."
+        },
+        {
+            "title": "Bathroom Installation",
+            "description": "Complete design and fitting services for your dream bathroom."
+        }
+    ]
+}
